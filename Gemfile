@@ -60,7 +60,7 @@ end
 
 
 # Bootstrap (CSS framework)
-gem "bootstrap", "~> 5.2"
+gem "bootstrap", "~> 5.3"
 
 # Forms helper
 gem "simple_form"
