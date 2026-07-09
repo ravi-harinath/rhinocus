@@ -44,7 +44,8 @@ The project uses **Rails 7.2**, **PostgreSQL**, **Bootstrap 5**, and **ERB templ
 
 ### **1. Clone the Repository**
 ```bash
-git clone https://github.com/YOUR_USERNAME/rhinocus_website.git
+git clone git@github.com:ravi-harinath/rhinocus.git
+
 cd rhinocus_website
 ```
 
